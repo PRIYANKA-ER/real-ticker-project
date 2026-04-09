@@ -1,0 +1,122 @@
+[
+  {
+    "ticker": "AAPL",
+    "companyName": "Apple",
+    "price": 180,
+    "change": 1.5,
+    "volume": 5000000,
+    "historicalPrices": [150, 160, 170, 165, 175, 180]
+  },
+  {
+    "ticker": "TSLA",
+    "companyName": "Tesla",
+    "price": 245,
+    "change": -3.2,
+    "volume": 8200000,
+    "historicalPrices": [210, 220, 235, 228, 240, 245]
+  },
+  {
+    "ticker": "GOOGL",
+    "companyName": "Alphabet",
+    "price": 138,
+    "change": 0.8,
+    "volume": 3100000,
+    "historicalPrices": [120, 125, 130, 128, 135, 138]
+  },
+  {
+    "ticker": "MSFT",
+    "companyName": "Microsoft",
+    "price": 415,
+    "change": 2.1,
+    "volume": 4500000,
+    "historicalPrices": [380, 390, 400, 395, 408, 415]
+  },
+  {
+    "ticker": "AMZN",
+    "companyName": "Amazon",
+    "price": 192,
+    "change": -1.4,
+    "volume": 6700000,
+    "historicalPrices": [170, 178, 185, 180, 188, 192]
+  },
+  {
+    "ticker": "NVDA",
+    "companyName": "NVIDIA",
+    "price": 875,
+    "change": 5.6,
+    "volume": 9800000,
+    "historicalPrices": [700, 750, 800, 820, 855, 875]
+  },
+  {
+    "ticker": "META",
+    "companyName": "Meta Platforms",
+    "price": 520,
+    "change": 3.3,
+    "volume": 3900000,
+    "historicalPrices": [460, 475, 490, 500, 510, 520]
+  },
+  {
+    "ticker": "NFLX",
+    "companyName": "Netflix",
+    "price": 630,
+    "change": -0.9,
+    "volume": 2100000,
+    "historicalPrices": [580, 595, 610, 605, 622, 630]
+  },
+  {
+    "ticker": "AMD",
+    "companyName": "Advanced Micro Devices",
+    "price": 162,
+    "change": 2.7,
+    "volume": 7400000,
+    "historicalPrices": [135, 142, 150, 148, 158, 162]
+  },
+  {
+    "ticker": "INTC",
+    "companyName": "Intel",
+    "price": 43,
+    "change": -0.5,
+    "volume": 5600000,
+    "historicalPrices": [38, 40, 42, 41, 43, 43]
+  },
+  {
+    "ticker": "JPM",
+    "companyName": "JPMorgan Chase",
+    "price": 198,
+    "change": 1.2,
+    "volume": 2800000,
+    "historicalPrices": [175, 180, 188, 185, 193, 198]
+  },
+  {
+    "ticker": "BAC",
+    "companyName": "Bank of America",
+    "price": 38,
+    "change": 0.4,
+    "volume": 4200000,
+    "historicalPrices": [32, 34, 36, 35, 37, 38]
+  },
+  {
+    "ticker": "DIS",
+    "companyName": "Walt Disney",
+    "price": 112,
+    "change": -1.8,
+    "volume": 3300000,
+    "historicalPrices": [95, 100, 108, 105, 110, 112]
+  },
+  {
+    "ticker": "UBER",
+    "companyName": "Uber Technologies",
+    "price": 78,
+    "change": 1.9,
+    "volume": 5900000,
+    "historicalPrices": [60, 65, 70, 68, 74, 78]
+  },
+  {
+    "ticker": "SPOT",
+    "companyName": "Spotify",
+    "price": 310,
+    "change": 4.1,
+    "volume": 1800000,
+    "historicalPrices": [255, 268, 280, 290, 300, 310]
+  }
+]
